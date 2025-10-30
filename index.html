@@ -1,0 +1,1659 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fuel Fire: Preparación de Comidas Mágicas con Macros para Chicas del Gimnasio</title>
+    <style>
+        @page {
+            size: A4;
+            margin: 0;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Georgia', serif;
+            color: #0d4d3d;
+            line-height: 1.6;
+        }
+        
+        .page {
+            width: 210mm;
+            min-height: 297mm;
+            padding: 40px;
+            margin: 0 auto;
+            background: #dce8e4;
+            page-break-after: always;
+        }
+        
+        .cover {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            min-height: 297mm;
+            background: linear-gradient(135deg, #a8cec0 0%, #dce8e4 100%);
+        }
+        
+        h1 {
+            font-size: 48px;
+            color: #0d4d3d;
+            margin-bottom: 20px;
+            font-weight: 600;
+            line-height: 1.2;
+            max-width: 800px;
+        }
+        
+        .subtitle {
+            font-size: 20px;
+            color: #1a5f4a;
+            margin-bottom: 40px;
+            font-style: italic;
+        }
+        
+        .highlight-box {
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            margin: 40px 0;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        
+        h2 {
+            font-size: 32px;
+            color: #0d4d3d;
+            margin-bottom: 20px;
+            border-bottom: 3px solid #57a68f;
+            padding-bottom: 10px;
+        }
+        
+        h3 {
+            font-size: 24px;
+            color: #0d4d3d;
+            margin: 30px 0 15px 0;
+        }
+        
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+            margin: 30px 0;
+        }
+        
+        .stat-card {
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+            text-align: center;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        
+        .stat-number {
+            font-size: 42px;
+            font-weight: bold;
+            color: #0d4d3d;
+            display: block;
+            margin-bottom: 10px;
+        }
+        
+        .stat-label {
+            font-size: 16px;
+            color: #1a5f4a;
+            font-weight: 600;
+        }
+        
+        .stat-description {
+            font-size: 14px;
+            color: #4a7a6b;
+            margin-top: 8px;
+        }
+        
+        .benefits-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+            margin: 30px 0;
+        }
+        
+        .benefit-card {
+            background: #f5f9f7;
+            padding: 25px;
+            border-radius: 12px;
+            border-left: 4px solid #57a68f;
+        }
+        
+        .icon {
+            width: 50px;
+            height: 50px;
+            background: #0d4d3d;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 15px;
+            color: white;
+            font-size: 24px;
+        }
+        
+        .benefit-title {
+            font-size: 18px;
+            font-weight: 600;
+            color: #0d4d3d;
+            margin-bottom: 10px;
+        }
+        
+        .chart-container {
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            margin: 30px 0;
+        }
+        
+        .bar-chart {
+            display: flex;
+            gap: 30px;
+            align-items: flex-end;
+            height: 300px;
+            margin-top: 20px;
+        }
+        
+        .bar-group {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .bar {
+            width: 60px;
+            background: #0d4d3d;
+            border-radius: 6px 6px 0 0;
+            position: relative;
+        }
+        
+        .bar.after {
+            background: #57a68f;
+        }
+        
+        .bar-label {
+            font-size: 12px;
+            color: #0d4d3d;
+            text-align: center;
+            max-width: 100px;
+        }
+        
+        .testimonial {
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+            margin: 20px 0;
+            border-left: 4px solid #57a68f;
+        }
+        
+        .testimonial-name {
+            font-weight: 600;
+            color: #0d4d3d;
+            margin-top: 10px;
+        }
+        
+        .recipe-card {
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+            margin: 20px 0;
+        }
+        
+        .macro-breakdown {
+            display: flex;
+            gap: 15px;
+            margin: 15px 0;
+            padding: 15px;
+            background: #f5f9f7;
+            border-radius: 8px;
+        }
+        
+        .macro-item {
+            flex: 1;
+            text-align: center;
+        }
+        
+        .macro-value {
+            font-size: 24px;
+            font-weight: bold;
+            color: #0d4d3d;
+        }
+        
+        .macro-label {
+            font-size: 12px;
+            color: #4a7a6b;
+            text-transform: uppercase;
+        }
+        
+        ul, ol {
+            margin-left: 25px;
+            margin-top: 15px;
+        }
+        
+        li {
+            margin-bottom: 10px;
+            color: #1a5f4a;
+        }
+        
+        .numbered-list {
+            counter-reset: item;
+            list-style: none;
+            margin-left: 0;
+        }
+        
+        .numbered-list li {
+            counter-increment: item;
+            padding-left: 60px;
+            position: relative;
+            margin-bottom: 25px;
+        }
+        
+        .numbered-list li::before {
+            content: counter(item);
+            position: absolute;
+            left: 0;
+            top: 0;
+            width: 40px;
+            height: 40px;
+            background: #0d4d3d;
+            color: white;
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            font-size: 20px;
+        }
+        
+        .process-step {
+            font-weight: 600;
+            color: #0d4d3d;
+            font-size: 18px;
+            margin-bottom: 5px;
+        }
+        
+        .cta-box {
+            background: linear-gradient(135deg, #0d4d3d 0%, #1a5f4a 100%);
+            color: white;
+            padding: 40px;
+            border-radius: 12px;
+            text-align: center;
+            margin: 40px 0;
+        }
+        
+        .cta-box h3 {
+            color: white;
+            font-size: 28px;
+        }
+        
+        .price {
+            font-size: 48px;
+            font-weight: bold;
+            margin: 20px 0;
+        }
+        
+        @media print {
+            .page {
+                margin: 0;
+                box-shadow: none;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Página de Portada -->
+    <div class="page cover">
+        <h1>Fuel Fire: Preparación de Comidas Mágicas con Macros</h1>
+        <p class="subtitle">Para Chicas del Gimnasio que Aman la Comida Real</p>
+        <div class="highlight-box">
+            <p style="font-size: 18px; line-height: 1.8;">
+                <strong>El 75% de nuestras usuarias cocinan 5 veces por semana</strong><br>
+                Ya no más dudas frente al refrigerador. Con nuestras recetas probadas y guías paso a paso, 
+                cada comida se convierte en una oportunidad para brillar.
+            </p>
+        </div>
+        <p style="font-size: 16px; margin-top: 30px; max-width: 700px;">
+            Imagina abrir tu cocina cada día sabiendo exactamente qué preparar, 
+            cómo hacerlo y que te va a quedar espectacular. Esa confianza es tuya.
+        </p>
+    </div>
+
+    <!-- Página 2: Por Qué Este Programa -->
+    <div class="page">
+        <h2>Por Qué Este Programa es Perfecto Para Ti</h2>
+        
+        <p style="font-size: 18px; margin: 20px 0;">
+            La comida saludable es lo tuyo, así que este programa se centra en preparaciones simples 
+            y sabrosas que alimentan tus entrenamientos —alto en proteínas, macros equilibrados sin complicaciones.
+        </p>
+
+        <div class="benefits-grid">
+            <div class="benefit-card">
+                <div class="icon">🔄</div>
+                <div class="benefit-title">Menos Hinchazón</div>
+                <p>Gut health optimizado para que te sientas ligera y poderosa todo el día.</p>
+            </div>
+            <div class="benefit-card">
+                <div class="icon">🌙</div>
+                <div class="benefit-title">+45 Min Sueño Profundo</div>
+                <p>Nutrición estratégica que mejora tu descanso nocturno naturalmente.</p>
+            </div>
+            <div class="benefit-card">
+                <div class="icon">⚡</div>
+                <div class="benefit-title">Gains Reales</div>
+                <p>Cuando tu digestión funciona bien, tu cuerpo construye músculo más eficientemente.</p>
+            </div>
+        </div>
+
+        <div class="highlight-box">
+            <p style="text-align: center; font-size: 16px; color: #1a5f4a;">
+                El gut health no es solo una moda: es la base para ganancias reales en el gym y 
+                energía sostenible durante todo el día.
+            </p>
+        </div>
+
+        <h3>Lo Que Incluye Tu Programa</h3>
+        <ul>
+            <li><strong>Plan rotativo de 4 semanas</strong> con 5 comidas balanceadas por día</li>
+            <li><strong>Libro de recetas imprimible</strong> con fotos paso a paso</li>
+            <li><strong>Plantillas de compras optimizadas</strong> para dos presupuestos</li>
+            <li><strong>Tracker amigable</strong> compatible con tus apps favoritas</li>
+            <li><strong>Guías de pairing</strong> con entrenamientos de gimnasio</li>
+        </ul>
+    </div>
+
+    <!-- Página 3: Comparación de Bienestar -->
+    <div class="page">
+        <h2>Comparación de Bienestar Semanal</h2>
+        
+        <p style="font-size: 16px; margin: 20px 0 40px 0; text-align: center; color: #1a5f4a;">
+            Resultados reales después de 4 semanas siguiendo el programa
+        </p>
+        
+        <div class="chart-container">
+            <div style="display: flex; justify-content: space-around; align-items: flex-end; height: 350px; padding: 20px 0;">
+                <div style="display: flex; flex-direction: column; align-items: center; gap: 15px;">
+                    <div style="display: flex; gap: 15px; align-items: flex-end;">
+                        <div style="width: 60px; height: 140px; background: #0d4d3d; border-radius: 8px 8px 0 0;"></div>
+                        <div style="width: 60px; height: 265px; background: #57a68f; border-radius: 8px 8px 0 0;"></div>
+                    </div>
+                    <p style="text-align: center; font-size: 14px; color: #0d4d3d; font-weight: 600; max-width: 120px; margin: 0;">
+                        Energía<br>Matutina
+                    </p>
+                </div>
+                
+                <div style="display: flex; flex-direction: column; align-items: center; gap: 15px;">
+                    <div style="display: flex; gap: 15px; align-items: flex-end;">
+                        <div style="width: 60px; height: 165px; background: #0d4d3d; border-radius: 8px 8px 0 0;"></div>
+                        <div style="width: 60px; height: 280px; background: #57a68f; border-radius: 8px 8px 0 0;"></div>
+                    </div>
+                    <p style="text-align: center; font-size: 14px; color: #0d4d3d; font-weight: 600; max-width: 120px; margin: 0;">
+                        Calidad de<br>Sueño
+                    </p>
+                </div>
+                
+                <div style="display: flex; flex-direction: column; align-items: center; gap: 15px;">
+                    <div style="display: flex; gap: 15px; align-items: flex-end;">
+                        <div style="width: 60px; height: 130px; background: #0d4d3d; border-radius: 8px 8px 0 0;"></div>
+                        <div style="width: 60px; height: 270px; background: #57a68f; border-radius: 8px 8px 0 0;"></div>
+                    </div>
+                    <p style="text-align: center; font-size: 14px; color: #0d4d3d; font-weight: 600; max-width: 120px; margin: 0;">
+                        Digestión<br>Óptima
+                    </p>
+                </div>
+                
+                <div style="display: flex; flex-direction: column; align-items: center; gap: 15px;">
+                    <div style="display: flex; gap: 15px; align-items: flex-end;">
+                        <div style="width: 60px; height: 120px; background: #0d4d3d; border-radius: 8px 8px 0 0;"></div>
+                        <div style="width: 60px; height: 285px; background: #57a68f; border-radius: 8px 8px 0 0;"></div>
+                    </div>
+                    <p style="text-align: center; font-size: 14px; color: #0d4d3d; font-weight: 600; max-width: 120px; margin: 0;">
+                        Confianza en<br>Cocina
+                    </p>
+                </div>
+            </div>
+            
+            <div style="display: flex; justify-content: center; gap: 40px; margin-top: 30px; padding-top: 20px; border-top: 2px solid #dce8e4;">
+                <div style="display: flex; align-items: center; gap: 12px;">
+                    <div style="width: 24px; height: 24px; background: #0d4d3d; border-radius: 6px;"></div>
+                    <span style="font-size: 15px; color: #0d4d3d; font-weight: 500;">Antes</span>
+                </div>
+                <div style="display: flex; align-items: center; gap: 12px;">
+                    <div style="width: 24px; height: 24px; background: #57a68f; border-radius: 6px;"></div>
+                    <span style="font-size: 15px; color: #0d4d3d; font-weight: 500;">Después de 4 Semanas</span>
+                </div>
+            </div>
+        </div>
+
+        <h3>Ahorro Real: Tiempo y Dinero</h3>
+        <div class="stats-grid">
+            <div class="stat-card">
+                <span class="stat-number">10h</span>
+                <div class="stat-label">Horas Ahorradas</div>
+                <p class="stat-description">Cada mes con meal prep estratégico</p>
+            </div>
+            <div class="stat-card">
+                <span class="stat-number">$50</span>
+                <div class="stat-label">Ahorro Mensual</div>
+                <p class="stat-description">Comprando inteligente con listas optimizadas</p>
+            </div>
+            <div class="stat-card">
+                <span class="stat-number">5x</span>
+                <div class="stat-label">Más Eficiente</div>
+                <p class="stat-description">Cocinas una vez, comes toda la semana</p>
+            </div>
+        </div>
+
+        <div class="highlight-box">
+            <p style="font-style: italic; color: #1a5f4a;">
+                Las listas de compras diseñadas para presupuestos reales eliminan el desperdicio 
+                y maximizan tu inversión en salud.
+            </p>
+        </div>
+    </div>
+
+    <!-- Página 4: Historias de Transformación -->
+    <div class="page">
+        <h2>Historias Reales de Transformación</h2>
+
+        <div class="testimonial">
+            <p style="font-style: italic;">
+                "Mis smoothies verdes cambiaron completamente mi recuperación post-entrenamiento. 
+                Antes tardaba días, ahora estoy lista al día siguiente."
+            </p>
+            <p class="testimonial-name">— Julia, 28 años</p>
+        </div>
+
+        <div class="testimonial">
+            <p style="font-style: italic;">
+                "El batch cooking literalmente salvó mi semana de gym. Ya no hay excusas para 
+                comer mal cuando todo está preparado."
+            </p>
+            <p class="testimonial-name">— Elena, 35 años</p>
+        </div>
+
+        <div class="testimonial">
+            <p style="font-style: italic;">
+                "Los postres bajos en calorías me quitaron toda la culpa. Puedo disfrutar sin 
+                sabotear mis resultados."
+            </p>
+            <p class="testimonial-name">— Paula, 31 años</p>
+        </div>
+
+        <h3>Resultados Verificados</h3>
+        <p style="margin: 20px 0;">
+            Basado en el feedback de más de 100 usuarias reales que han completado el programa de 4 semanas:
+        </p>
+
+        <div class="stats-grid">
+            <div class="stat-card">
+                <span class="stat-number">92%</span>
+                <div class="stat-label">Energía Aumentada</div>
+            </div>
+            <div class="stat-card">
+                <span class="stat-number">87%</span>
+                <div class="stat-label">Tonificación Visible</div>
+            </div>
+            <div class="stat-card">
+                <span class="stat-number">94%</span>
+                <div class="stat-label">Hábitos Sostenibles</div>
+            </div>
+        </div>
+
+        <div class="cta-box">
+            <h3>Transforma Tu Cocina en 4 Semanas</h3>
+            <p style="font-size: 18px; margin: 20px 0; line-height: 1.8;">
+                Cada comida que preparas es una inversión en tu energía, tu fuerza y tu bienestar. 
+                Imagina despertar cada día sabiendo exactamente qué cocinar, sintiéndote segura y 
+                empoderada en tu cocina. Ese futuro comienza hoy.
+            </p>
+        </div>
+    </div>
+
+    <!-- Página 5: Semana 1 - Staples de Inicio Rápido -->
+    <div class="page">
+        <h2>Semana 1: Staples de Inicio Rápido</h2>
+        
+        <p style="font-size: 18px; margin-bottom: 25px;">
+            10 recetas fáciles enfocadas en preps de 30 minutos. Desgloses de macros apuntando a 
+            <strong>40% carbs / 30% proteína / 30% grasas</strong>.
+        </p>
+
+        <div class="recipe-card">
+            <h3 style="margin-top: 0;">1. Overnight Oats de Proteína</h3>
+            <p><strong>Tiempo de prep:</strong> 5 minutos la noche anterior</p>
+            <div class="macro-breakdown">
+                <div class="macro-item">
+                    <div class="macro-value">35g</div>
+                    <div class="macro-label">Proteína</div>
+                </div>
+                <div class="macro-item">
+                    <div class="macro-value">45g</div>
+                    <div class="macro-label">Carbs</div>
+                </div>
+                <div class="macro-item">
+                    <div class="macro-value">12g</div>
+                    <div class="macro-label">Grasas</div>
+                </div>
+            </div>
+            <p><strong>Ingredientes:</strong> Avena, proteína en polvo, leche de almendras, 
+            semillas de chía, frutos rojos, mantequilla de almendra</p>
+        </div>
+
+        <div class="recipe-card">
+            <h3 style="margin-top: 0;">2. Sheet-Pan Chicken</h3>
+            <p><strong>Tiempo de prep:</strong> 30 minutos</p>
+            <div class="macro-breakdown">
+                <div class="macro-item">
+                    <div class="macro-value">42g</div>
+                    <div class="macro-label">Proteína</div>
+                </div>
+                <div class="macro-item">
+                    <div class="macro-value">28g</div>
+                    <div class="macro-label">Carbs</div>
+                </div>
+                <div class="macro-item">
+                    <div class="macro-value">15g</div>
+                    <div class="macro-label">Grasas</div>
+                </div>
+            </div>
+            <p><strong>Ingredientes:</strong> Pechuga de pollo, batatas, brócoli, pimientos, 
+            aceite de oliva, especias mediterráneas</p>
+        </div>
+
+        <h3>Macro 101: Lo Esencial</h3>
+        <div class="highlight-box">
+            <p><strong>¿Qué son los macros?</strong></p>
+            <ul>
+                <li><strong>Proteína:</strong> Construye y repara músculo (carne, pescado, huevos, proteína en polvo)</li>
+                <li><strong>Carbohidratos:</strong> Energía para entrenamientos (avena, arroz, batatas, frutas)</li>
+                <li><strong>Grasas:</strong> Hormonas y saciedad (aguacate, frutos secos, aceite de oliva)</li>
+            </ul>
+        </div>
+
+        <h3>Swaps Inteligentes</h3>
+        <ul>
+            <li><strong>Sin gluten:</strong> Cambia avena regular por avena certificada sin gluten</li>
+            <li><strong>Vegano:</strong> Sustituye pollo por tofu extra firme o tempeh</li>
+            <li><strong>Bajo presupuesto:</strong> Usa muslos de pollo en lugar de pechuga</li>
+        </ul>
+    </div>
+
+    <!-- Página 6: Semana 2 - Poder de Proteína -->
+    <div class="page">
+        <h2>Semana 2: Poder de Proteína</h2>
+
+        <p style="font-size: 18px; margin-bottom: 25px;">
+            Giros altos en proteína, hacks de cocción en lote y potenciadores de sabor con 
+            hierbas y especias que transforman platos simples.
+        </p>
+
+        <div class="recipe-card">
+            <h3 style="margin-top: 0;">3. Bowl de Quinoa Mediterráneo</h3>
+            <p><strong>Tiempo de prep:</strong> 25 minutos (batch cooking)</p>
+            <div class="macro-breakdown">
+                <div class="macro-item">
+                    <div class="macro-value">38g</div>
+                    <div class="macro-label">Proteína</div>
+                </div>
+                <div class="macro-item">
+                    <div class="macro-value">52g</div>
+                    <div class="macro-label">Carbs</div>
+                </div>
+                <div class="macro-item">
+                    <div class="macro-value">18g</div>
+                    <div class="macro-label">Grasas</div>
+                </div>
+            </div>
+            <p><strong>Ingredientes:</strong> Quinoa, garbanzos tostados, pepino, tomates cherry, 
+            feta, hummus, limón</p>
+        </div>
+
+        <div class="recipe-card">
+            <h3 style="margin-top: 0;">4. Salteado de Pavo Picante</h3>
+            <p><strong>Tiempo de prep:</strong> 20 minutos</p>
+            <div class="macro-breakdown">
+                <div class="macro-item">
+                    <div class="macro-value">45g</div>
+                    <div class="macro-label">Proteína</div>
+                </div>
+                <div class="macro-item">
+                    <div class="macro-value">35g</div>
+                    <div class="macro-label">Carbs</div>
+                </div>
+                <div class="macro-item">
+                    <div class="macro-value">14g</div>
+                    <div class="macro-label">Grasas</div>
+                </div>
+            </div>
+            <p><strong>Ingredientes:</strong> Pavo molido, arroz integral, vegetales mixtos, 
+            salsa teriyaki ligera, jengibre, ajo</p>
+        </div>
+
+        <h3>Mitos de Proteína Desmentidos</h3>
+        <div class="highlight-box">
+            <p><strong>¿Necesitas 1g de proteína por libra de peso corporal?</strong></p>
+            <p style="margin-top: 10px;">
+                Para la mayoría de mujeres activas, 0.7-0.9g por libra es suficiente. 
+                Más importante que la cantidad exacta es la <strong>consistencia</strong> 
+                y <strong>distribución</strong> a lo largo del día.
+            </p>
+            <p style="margin-top: 15px;"><strong>Tip Pro:</strong> Apunta a 25-35g de proteína 
+            por comida para máxima síntesis muscular.</p>
+        </div>
+
+        <h3>Calculadora de Matemáticas de Comidas</h3>
+        <div class="stats-grid">
+            <div class="stat-card">
+                <span class="stat-number">25-35g</span>
+                <div class="stat-label">Proteína/Comida</div>
+                <p class="stat-description">Óptimo para construcción muscular</p>
+            </div>
+            <div class="stat-card">
+                <span class="stat-number">40-50g</span>
+                <div class="stat-label">Carbs/Comida</div>
+                <p class="stat-description">Pre-entrenamiento</p>
+            </div>
+            <div class="stat-card">
+                <span class="stat-number">12-18g</span>
+                <div class="stat-label">Grasas/Comida</div>
+                <p class="stat-description">Saciedad y hormonas</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Página 7: Semana 3 - Vibes de Verduras -->
+    <div class="page">
+        <h2>Semana 3: Vibes de Verduras</h2>
+
+        <p style="font-size: 18px; margin-bottom: 25px;">
+            Platos equilibrados con énfasis en alimentos antiinflamatorios para acelerar 
+            tu recuperación post-gym.
+        </p>
+
+        <div class="benefits-grid">
+            <div class="benefit-card">
+                <div class="icon">🥬</div>
+                <div class="benefit-title">Alimentos Antiinflamatorios</div>
+                <p>Verduras de hoja verde, frutos rojos y especias que reducen la 
+                inflamación muscular naturalmente.</p>
+            </div>
+            <div class="benefit-card">
+                <div class="icon">🌙</div>
+                <div class="benefit-title">Repara Mientras Duermes</div>
+                <p>Proteínas de liberación lenta y nutrientes clave que trabajan 
+                durante tu descanso nocturno.</p>
+            </div>
+            <div class="benefit-card">
+                <div class="icon">💪</div>
+                <div class="benefit-title">Regeneración Muscular</div>
+                <p>Aminoácidos esenciales y micronutrientes que aceleran la 
+                reparación del tejido muscular.</p>
+            </div>
+        </div>
+
+        <div class="recipe-card">
+            <h3 style="margin-top: 0;">5. Smoothie Verde Potente</h3>
+            <p><strong>Tiempo de prep:</strong> 5 minutos</p>
+            <div class="macro-breakdown">
+                <div class="macro-item">
+                    <div class="macro-value">28g</div>
+                    <div class="macro-label">Proteína</div>
+                </div>
+                <div class="macro-item">
+                    <div class="macro-value">38g</div>
+                    <div class="macro-label">Carbs</div>
+                </div>
+                <div class="macro-item">
+                    <div class="macro-value">10g</div>
+                    <div class="macro-label">Grasas</div>
+                </div>
+            </div>
+            <p><strong>Ingredientes:</strong> Espinaca, plátano, proteína en polvo, 
+            mantequilla de almendra, leche de coco, semillas de cáñamo</p>
+        </div>
+
+        <div class="recipe-card">
+            <h3 style="margin-top: 0;">6. Frascos de Ensalada Arcoíris</h3>
+            <p><strong>Tiempo de prep:</strong> 15 minutos (batch para toda la semana)</p>
+            <div class="macro-breakdown">
+                <div class="macro-item">
+                    <div class="macro-value">32g</div>
+                    <div class="macro-label">Proteína</div>
+                </div>
+                <div class="macro-item">
+                    <div class="macro-value">42g</div>
+                    <div class="macro-label">Carbs</div>
+                </div>
+                <div class="macro-item">
+                    <div class="macro-value">16g</div>
+                    <div class="macro-label">Grasas</div>
+                </div>
+            </div>
+            <p><strong>Ingredientes:</strong> Variedad de vegetales coloridos, proteína 
+            a elección, quinoa, aderezo casero de mostaza y miel</p>
+        </div>
+
+        <h3>El Enlace Intestino-Gimnasio</h3>
+        <div class="highlight-box">
+            <p>Tu recuperación muscular comienza en tu intestino. Cuando tu digestión 
+            funciona bien:</p>
+            <ul>
+                <li>Absorbes mejor los nutrientes esenciales para construir músculo</li>
+                <li>Reduces la inflamación sistémica que ralentiza la recuperación</li>
+                <li>Mejoras la producción de neurotransmisores que regulan el sueño</li>
+                <li>Optimizas tu metabolismo energético para entrenamientos más intensos</li>
+            </ul>
+        </div>
+
+        <h3>Opciones "Día Perezoso" Sin Cocinar</h3>
+        <ul>
+            <li><strong>Bowl de yogurt griego:</strong> Yogurt + granola + frutos rojos + miel</li>
+            <li><strong>Wrap de pavo:</strong> Tortilla integral + pavo + aguacate + vegetales</li>
+            <li><strong>Tuna salad:</strong> Atún + edamame + ensalada preparada + limón</li>
+        </ul>
+    </div>
+
+    <!-- Página 8: Semana 4 - Sostén y Cambia -->
+    <div class="page">
+        <h2>Semana 4: Sostén y Cambia</h2>
+
+        <p style="font-size: 18px; margin-bottom: 25px;">
+            Personalización avanzada: escala tus recetas según tus calorías objetivo, 
+            disfruta postres saludables y aprende tweaks a largo plazo.
+        </p>
+
+        <div class="recipe-card">
+            <h3 style="margin-top: 0;">7. Brownie Proteico (bajo 200 cal)</h3>
+            <p><strong>Tiempo de prep:</strong> 8 minutos en microondas</p>
+            <div class="macro-breakdown">
+                <div class="macro-item">
+                    <div class="macro-value">18g</div>
+                    <div class="macro-label">Proteína</div>
+                </div>
+                <div class="macro-item">
+                    <div class="macro-value">22g</div>
+                    <div class="macro-label">Carbs</div>
+                </div>
+                <div class="macro-item">
+                    <div class="macro-value">6g</div>
+                    <div class="macro-label">Grasas</div>
+                </div>
+            </div>
+            <p><strong>Ingredientes:</strong> Proteína de chocolate, harina de almendra, 
+            cacao en polvo, huevo, stevia, chips de chocolate 70%</p>
+        </div>
+
+        <div class="recipe-card">
+            <h3 style="margin-top: 0;">8. Pizza de Coliflor Alta en Proteína</h3>
+            <p><strong>Tiempo de prep:</strong> 35 minutos</p>
+            <div class="macro-breakdown">
+                <div class="macro-item">
+                    <div class="macro-value">36g</div>
+                    <div class="macro-label">Proteína</div>
+                </div>
+                <div class="macro-item">
+                    <div class="macro-value">28g</div>
+                    <div class="macro-label">Carbs</div>
+                </div>
+                <div class="macro-item">
+                    <div class="macro-value">14g</div>
+                    <div class="macro-label">Grasas</div>
+                </div>
+            </div>
+            <p><strong>Ingredientes:</strong> Base de coliflor, mozzarella ligera, 
+            tomates, albahaca, pollo desmenuzado, aceitunas</p>
+        </div>
+
+        <h3>Cómo Personalizar Para Tus Calorías</h3>
+        <div class="stats-grid">
+            <div class="stat-card">
+                <span class="stat-number">1400-1600</span>
+                <div class="stat-label">Déficit Ligero</div>
+                <p class="stat-description">Reduce porciones de grasas en 25%</p>
+            </div>
+            <div class="stat-card">
+                <span class="stat-number">1800-2000</span>
+                <div class="stat-label">Mantenimiento</div>
+                <p class="stat-description">Sigue las recetas tal cual</p>
+            </div>
+            <div class="stat-card">
+                <span class="stat-number">2200-2400</span>
+                <div class="stat-label">Volumen</div>
+                <p class="stat-description">Añade 30g carbs por comida</p>
+            </div>
+        </div>
+
+        <h3>Seguimiento Sin Obsesión</h3>
+        <div class="highlight-box">
+            <p><strong>La filosofía balanceada:</strong></p>
+            <ul>
+                <li><strong>Usa apps:</strong> MyFitnessPal o Cronometer las primeras 2 semanas 
+                para aprender porciones</li>
+                <li><strong>Luego intuición:</strong> Tu cuerpo aprende a reconocer qué necesita</li>
+                <li><strong>Check-in semanal:</strong> Energía, sueño y rendimiento > báscula</li>
+                <li><strong>Regla 80/20:</strong> 80% en plan, 20% flexibilidad social</li>
+            </ul>
+        </div>
+
+        <h3>Manejando Antojos</h3>
+        <ul>
+            <li><strong>Dulce:</strong> Fruta + yogurt griego + canela (simula postre)</li>
+            <li><strong>Salado:</strong> Palomitas caseras con especias + parmesano</li>
+            <li><strong>Chocolate:</strong> Batido de proteína de chocolate + mantequilla de maní</li>
+            <li><strong>Crujiente:</strong> Garbanzos tostados con especias</li>
+        </ul>
+    </div>
+
+    <!-- Página 9: Combustible para Workouts Intensos -->
+    <div class="page">
+        <h2>Combustible para Workouts Intensos</h2>
+
+        <p style="font-size: 18px; margin-bottom: 25px;">
+            Descubre cómo elegir los carbohidratos correctos y el timing perfecto de 
+            nutrientes para mantener tu energía estable desde tu primera comida hasta 
+            tu último ejercicio del día.
+        </p>
+
+        <div class="benefits-grid">
+            <div class="benefit-card">
+                <div class="icon">⚡</div>
+                <div class="benefit-title">Menos Crashes de Azúcar</div>
+                <p>Estabiliza tus niveles de glucosa con combinaciones estratégicas 
+                de carbohidratos complejos y proteína.</p>
+            </div>
+            <div class="benefit-card">
+                <div class="icon">🎯</div>
+                <div class="benefit-title">Más Focus en el Gym</div>
+                <p>Claridad mental y concentración durante entrenamientos intensos 
+                gracias a nutrición cerebral optimizada.</p>
+            </div>
+            <div class="benefit-card">
+                <div class="icon">🔋</div>
+                <div class="benefit-title">Energía Sostenida</div>
+                <p>Combustible que dura todo el entrenamiento sin picos ni caídas 
+                de energía.</p>
+            </div>
+        </div>
+
+        <h3>Timing de Nutrientes Pre-Workout</h3>
+        <div class="highlight-box">
+            <p><strong>2-3 horas antes:</strong></p>
+            <ul>
+                <li>Comida completa balanceada (proteína + carbs complejos + grasas)</li>
+                <li>Ejemplo: Pollo + arroz integral + aguacate</li>
+            </ul>
+            <p style="margin-top: 15px;"><strong>30-60 minutos antes:</strong></p>
+            <ul>
+                <li>Snack ligero (carbs simples + proteína fácil de digerir)</li>
+                <li>Ejemplo: Plátano + proteína en polvo o yogurt griego</li>
+            </ul>
+        </div>
+
+        <h3>Timing Post-Workout</h3>
+        <div class="recipe-card">
+            <h3 style="margin-top: 0;">Ventana Anabólica (0-30 min después)</h3>
+            <p><strong>Batido de Recuperación Rápida</strong></p>
+            <div class="macro-breakdown">
+                <div class="macro-item">
+                    <div class="macro-value">30g</div>
+                    <div class="macro-label">Proteína</div>
+                </div>
+                <div class="macro-item">
+                    <div class="macro-value">45g</div>
+                    <div class="macro-label">Carbs</div>
+                </div>
+                <div class="macro-item">
+                    <div class="macro-value">5g</div>
+                    <div class="macro-label">Grasas</div>
+                </div>
+            </div>
+            <p><strong>Ingredientes:</strong> Proteína de suero, plátano, dátiles, 
+            leche de almendras, creatina (opcional)</p>
+        </div>
+
+        <div class="recipe-card">
+            <h3 style="margin-top: 0;">Comida Completa (1-2 horas después)</h3>
+            <p><strong>Bowl de Recuperación</strong></p>
+            <div class="macro-breakdown">
+                <div class="macro-item">
+                    <div class="macro-value">40g</div>
+                    <div class="macro-label">Proteína</div>
+                </div>
+                <div class="macro-item">
+                    <div class="macro-value">55g</div>
+                    <div class="macro-label">Carbs</div>
+                </div>
+                <div class="macro-item">
+                    <div class="macro-value">18g</div>
+                    <div class="macro-label">Grasas</div>
+                </div>
+            </div>
+            <p><strong>Ingredientes:</strong> Salmón o pavo, batata asada, espinacas 
+            salteadas, aceite de oliva</p>
+        </div>
+    </div>
+
+    <!-- Página 10: Batch Cooking Maestro -->
+    <div class="page">
+        <h2>Batch Cooking: Tu Arma Secreta</h2>
+
+        <p style="font-size: 18px; margin-bottom: 25px;">
+            Cocina una vez, come toda la semana sin repetir sabores. El batch cooking 
+            es la clave para mantener tu plan sin sentirte abrumada.
+        </p>
+
+        <ol class="numbered-list">
+            <li>
+                <div class="process-step">Batch Cooking 101</div>
+                <p>Cocina una vez, come toda la semana sin repetir sabores. Dedica 2-3 
+                horas el domingo para preparar bases versátiles.</p>
+            </li>
+            <li>
+                <div class="process-step">Proteínas Base</div>
+                <p>Cocina 3-4 proteínas diferentes: pollo al horno, carne molida, 
+                pescado a la plancha, huevos duros.</p>
+            </li>
+            <li>
+                <div class="process-step">Carbohidratos Inteligentes</div>
+                <p>Prepara 2-3 opciones: arroz integral, batatas asadas, quinoa. 
+                Almacena en porciones individuales.</p>
+            </li>
+            <li>
+                <div class="process-step">Vegetales Listos</div>
+                <p>Corta y guarda vegetales crudos en contenedores. Asa una bandeja 
+                grande de vegetales mixtos con especias.</p>
+            </li>
+            <li>
+                <div class="process-step">Salsas y Aderezos</div>
+                <p>Prepara 3-4 salsas caseras en frascos pequeños para transformar 
+                los mismos ingredientes en comidas diferentes.</p>
+            </li>
+        </ol>
+
+        <h3>10+ Staples Maestros</h3>
+        <div class="highlight-box">
+            <p>Recetas versátiles que se adaptan a cualquier momento del día:</p>
+            <ul>
+                <li><strong>Base de pollo desmenuzado:</strong> Tacos, ensaladas, wraps, bowls</li>
+                <li><strong>Quinoa cocida:</strong> Desayuno caliente, lunch frío, dinner bowl</li>
+                <li><strong>Huevos duros:</strong> Snacks, ensaladas, wraps express</li>
+                <li><strong>Hummus casero:</strong> Dip, aderezo, spread para wraps</li>
+                <li><strong>Vegetales asados:</strong> Guarnición, base de bowl, wrap filling</li>
+            </ul>
+        </div>
+
+        <h3>Sistema de Contenedores</h3>
+        <div class="stats-grid">
+            <div class="stat-card">
+                <span class="stat-number">5</span>
+                <div class="stat-label">Contenedores Grandes</div>
+                <p class="stat-description">Para proteínas y carbs base</p>
+            </div>
+            <div class="stat-card">
+                <span class="stat-number">10</span>
+                <div class="stat-label">Contenedores Medianos</div>
+                <p class="stat-description">Comidas completas individuales</p>
+            </div>
+            <div class="stat-card">
+                <span class="stat-number">8</span>
+                <div class="stat-label">Contenedores Pequeños</div>
+                <p class="stat-description">Snacks, salsas, aderezos</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Página 11: Listas de Compras -->
+    <div class="page">
+        <h2>Listas de Compras Optimizadas</h2>
+
+        <p style="font-size: 18px; margin-bottom: 25px;">
+            Dos presupuestos diseñados para maximizar calidad sin desperdiciar dinero. 
+            Compra inteligente, cocina mejor.
+        </p>
+
+        <h3>Presupuesto Básico ($60-80/semana)</h3>
+        <div class="highlight-box">
+            <p><strong>Proteínas:</strong></p>
+            <ul>
+                <li>Pollo (muslos o pechuga en oferta) - 2 lbs</li>
+                <li>Huevos - 2 docenas</li>
+                <li>Atún en lata - 4 latas</li>
+                <li>Proteína en polvo - 1 bote (dura 2-3 semanas)</li>
+                <li>Yogurt griego natural - 32 oz</li>
+            </ul>
+            <p><strong>Carbohidratos:</strong></p>
+            <ul>
+                <li>Avena - 1 contenedor grande</li>
+                <li>Arroz integral - 2 lbs</li>
+                <li>Batatas - 3 lbs</li>
+                <li>Plátanos - 1 racimo</li>
+                <li>Pan integral - 1 paquete</li>
+            </ul>
+            <p><strong>Vegetales:</strong></p>
+            <ul>
+                <li>Espinaca - 2 bolsas</li>
+                <li>Brócoli - 2 coronas</li>
+                <li>Zanahorias - 1 bolsa</li>
+                <li>Pimientos - 3 unidades</li>
+                <li>Cebolla - 2 unidades</li>
+            </ul>
+            <p><strong>Grasas:</strong></p>
+            <ul>
+                <li>Mantequilla de maní - 1 frasco</li>
+                <li>Aceite de oliva - 1 botella</li>
+                <li>Aguacates - 3 unidades</li>
+            </ul>
+        </div>
+
+        <h3>Presupuesto Premium ($100-130/semana)</h3>
+        <div class="highlight-box">
+            <p><strong>Todo lo del básico PLUS:</strong></p>
+            <ul>
+                <li>Salmón fresco - 1 lb</li>
+                <li>Pechuga de pavo molida orgánica - 1 lb</li>
+                <li>Quinoa - 1 bolsa</li>
+                <li>Frutos rojos orgánicos - 2 contenedores</li>
+                <li>Mix de vegetales orgánicos - variedad</li>
+                <li>Mantequilla de almendra - 1 frasco</li>
+                <li>Leche de almendras sin azúcar - 1 cartón</li>
+                <li>Semillas de chía y cáñamo - 1 bolsa cada una</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Página 12: Esenciales de Despensa -->
+    <div class="page">
+        <h2>Esenciales de Despensa</h2>
+
+        <p style="font-size: 18px; margin-bottom: 25px;">
+            Ingredientes que siempre debes tener a mano para transformar comidas básicas 
+            en creaciones deliciosas.
+        </p>
+
+        <div class="benefits-grid">
+            <div class="benefit-card">
+                <div class="benefit-title">Especias Transformadoras</div>
+                <ul style="font-size: 14px; margin-top: 10px;">
+                    <li>Ajo en polvo</li>
+                    <li>Cebolla en polvo</li>
+                    <li>Pimentón ahumado</li>
+                    <li>Comino</li>
+                    <li>Orégano</li>
+                    <li>Canela</li>
+                    <li>Cúrcuma</li>
+                </ul>
+            </div>
+            <div class="benefit-card">
+                <div class="benefit-title">Condimentos Base</div>
+                <ul style="font-size: 14px; margin-top: 10px;">
+                    <li>Salsa de soya baja en sodio</li>
+                    <li>Vinagre de manzana</li>
+                    <li>Mostaza Dijon</li>
+                    <li>Miel cruda</li>
+                    <li>Limones/limas</li>
+                    <li>Tahini</li>
+                </ul>
+            </div>
+            <div class="benefit-card">
+                <div class="benefit-title">Potenciadores de Sabor</div>
+                <ul style="font-size: 14px; margin-top: 10px;">
+                    <li>Levadura nutricional</li>
+                    <li>Caldo de huesos</li>
+                    <li>Aminoácidos líquidos</li>
+                    <li>Extracto de vainilla</li>
+                    <li>Cacao en polvo</li>
+                    <li>Stevia natural</li>
+                </ul>
+            </div>
+        </div>
+
+        <h3>Hacks de Chef Casera</h3>
+        <div class="highlight-box">
+            <p><strong>Transforma platos simples en gourmet:</strong></p>
+            <ul>
+                <li><strong>Pollo básico →</strong> Añade pimentón ahumado + limón = 
+                pollo mediterráneo</li>
+                <li><strong>Arroz blanco →</strong> Cocina con caldo de huesos + cúrcuma = 
+                arroz dorado antiinflamatorio</li>
+                <li><strong>Yogurt →</strong> Mezcla con tahini + ajo = salsa tzatziki proteica</li>
+                <li><strong>Vegetales →</strong> Asa con levadura nutricional = sabor 
+                "queso" sin lácteos</li>
+            </ul>
+        </div>
+
+        <h3>Substituciones Inteligentes</h3>
+        <div class="stats-grid">
+            <div class="stat-card">
+                <div class="stat-label">Sin Lácteos</div>
+                <p class="stat-description">Yogurt griego → Yogurt de coco<br>
+                Leche → Leche de almendras<br>
+                Queso → Levadura nutricional</p>
+            </div>
+            <div class="stat-card">
+                <div class="stat-label">Bajo en Carbs</div>
+                <p class="stat-description">Arroz → Arroz de coliflor<br>
+                Pasta → Zoodles<br>
+                Pan → Wraps de lechuga</p>
+            </div>
+            <div class="stat-card">
+                <div class="stat-label">Más Proteína</div>
+                <p class="stat-description">Harina → Harina de almendra<br>
+                Azúcar → Proteína saborizada<br>
+                Leche → Leche proteica</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Página 13: Guía de Pairing con Entrenamientos -->
+    <div class="page">
+        <h2>Guía de Pairing con Entrenamientos</h2>
+
+        <p style="font-size: 18px; margin-bottom: 25px;">
+            Sincroniza tu nutrición con tu rutina de gimnasio para maximizar resultados 
+            y recuperación.
+        </p>
+
+        <div class="recipe-card">
+            <h3 style="margin-top: 0;">Día de Piernas (Alto Volumen)</h3>
+            <p><strong>Calorías objetivo: 2000-2200</strong></p>
+            <div style="margin: 15px 0;">
+                <p><strong>Desayuno (Pre-workout):</strong> Overnight oats + plátano + 
+                mantequilla de almendra</p>
+                <p><strong>Post-workout:</strong> Batido de proteína + dátiles</p>
+                <p><strong>Almuerzo:</strong> Bowl de quinoa con pollo + batata</p>
+                <p><strong>Snack:</strong> Yogurt griego + frutos rojos</p>
+                <p><strong>Cena:</strong> Salmón + arroz integral + brócoli</p>
+            </div>
+            <div class="macro-breakdown">
+                <div class="macro-item">
+                    <div class="macro-value">165g</div>
+                    <div class="macro-label">Proteína</div>
+                </div>
+                <div class="macro-item">
+                    <div class="macro-value">220g</div>
+                    <div class="macro-label">Carbs</div>
+                </div>
+                <div class="macro-item">
+                    <div class="macro-value">65g</div>
+                    <div class="macro-label">Grasas</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="recipe-card">
+            <h3 style="margin-top: 0;">Día de Upper Body (Moderado)</h3>
+            <p><strong>Calorías objetivo: 1800-1950</strong></p>
+            <div style="margin: 15px 0;">
+                <p><strong>Desayuno:</strong> Huevos revueltos + tostada integral + aguacate</p>
+                <p><strong>Pre-workout:</strong> Plátano + mantequilla de maní</p>
+                <p><strong>Post-workout:</strong> Batido proteico</p>
+                <p><strong>Almuerzo:</strong> Sheet-pan chicken + vegetales asados</p>
+                <p><strong>Cena:</strong> Salteado de pavo + quinoa</p>
+            </div>
+            <div class="macro-breakdown">
+                <div class="macro-item">
+                    <div class="macro-value">155g</div>
+                    <div class="macro-label">Proteína</div>
+                </div>
+                <div class="macro-item">
+                    <div class="macro-value">180g</div>
+                    <div class="macro-label">Carbs</div>
+                </div>
+                <div class="macro-item">
+                    <div class="macro-value">58g</div>
+                    <div class="macro-label">Grasas</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="recipe-card">
+            <h3 style="margin-top: 0;">Día de Descanso Activo</h3>
+            <p><strong>Calorías objetivo: 1600-1750</strong></p>
+            <div style="margin: 15px 0;">
+                <p><strong>Desayuno:</strong> Smoothie verde proteico</p>
+                <p><strong>Snack:</strong> Hummus + vegetales</p>
+                <p><strong>Almuerzo:</strong> Frasco de ensalada con atún</p>
+                <p><strong>Snack:</strong> Yogurt con semillas</p>
+                <p><strong>Cena:</strong> Pizza de coliflor + ensalada</p>
+            </div>
+            <div class="macro-breakdown">
+                <div class="macro-item">
+                    <div class="macro-value">140g</div>
+                    <div class="macro-label">Proteína</div>
+                </div>
+                <div class="macro-item">
+                    <div class="macro-value">150g</div>
+                    <div class="macro-label">Carbs</div>
+                </div>
+                <div class="macro-item">
+                    <div class="macro-value">52g</div>
+                    <div class="macro-label">Grasas</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Página 14: Tu Plan de 4 Semanas -->
+    <div class="page">
+        <h2>Tu Plan de Acción: 4 Semanas</h2>
+
+        <p style="font-size: 18px; margin-bottom: 25px;">
+            Sigue este roadmap probado para transformar tu relación con la comida 
+            y tu cuerpo en solo un mes.
+        </p>
+
+        <ol class="numbered-list">
+            <li>
+                <div class="process-step">Descarga el programa completo</div>
+                <p>Acceso inmediato a todas las recetas y guías. Imprime o guarda 
+                en tu dispositivo favorito.</p>
+            </li>
+            <li>
+                <div class="process-step">Comienza tu primera semana</div>
+                <p>Sigue el plan paso a paso sin complicaciones. Todo está medido 
+                y calculado para ti.</p>
+            </li>
+            <li>
+                <div class="process-step">Siente los cambios</div>
+                <p>Resultados visibles desde la primera semana: más energía, mejor 
+                sueño, digestión optimizada.</p>
+            </li>
+            <li>
+                <div class="process-step">Conviértete en meal boss</div>
+                <p>4 semanas hasta la versión más fueled de ti. Domina tu cocina 
+                como una pro.</p>
+            </li>
+        </ol>
+
+        <div class="chart-container">
+            <h3 style="margin-top: 0; text-align: center;">Progreso Esperado</h3>
+            <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; margin-top: 20px;">
+                <div>
+                    <p><strong>Semana 1:</strong></p>
+                    <ul style="font-size: 14px;">
+                        <li>Aprende las bases del meal prep</li>
+                        <li>Domina tus macros</li>
+                        <li>Establece rutina de compras</li>
+                    </ul>
+                </div>
+                <div>
+                    <p><strong>Semana 2:</strong></p>
+                    <ul style="font-size: 14px;">
+                        <li>Optimiza timing de nutrientes</li>
+                        <li>Experimenta con batch cooking</li>
+                        <li>Nota mejoras en energía</li>
+                    </ul>
+                </div>
+                <div>
+                    <p><strong>Semana 3:</strong></p>
+                    <ul style="font-size: 14px;">
+                        <li>Incorpora alimentos antiinflamatorios</li>
+                        <li>Acelera recuperación</li>
+                        <li>Duerme más profundamente</li>
+                    </ul>
+                </div>
+                <div>
+                    <p><strong>Semana 4:</strong></p>
+                    <ul style="font-size: 14px;">
+                        <li>Personaliza tu plan</li>
+                        <li>Maneja antojos con confianza</li>
+                        <li>Crea sostenibilidad a largo plazo</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="cta-box">
+            <h3>Gracias por nutrirte en grande</h3>
+            <p style="margin: 20px 0; font-size: 18px;">
+                ¡Enciende tu energía, chica gym! ⚡
+            </p>
+            <p style="font-size: 16px; opacity: 0.9;">
+                Ahora tienes todas las herramientas para dominar tu cocina y 
+                alimentar tus gains. ¡A brillar!
+            </p>
+        </div>
+    </div>
+
+    <!-- Página 15: Recursos Adicionales -->
+    <div class="page">
+        <h2>Recursos Adicionales</h2>
+
+        <p style="font-size: 18px; margin-bottom: 25px;">
+            Herramientas extras para llevar tu meal prep al siguiente nivel.
+        </p>
+
+        <h3>Apps Recomendadas</h3>
+        <div class="benefits-grid">
+            <div class="benefit-card">
+                <div class="benefit-title">MyFitnessPal</div>
+                <p>Tracking de macros, base de datos enorme, escaneo de códigos de barras.</p>
+            </div>
+            <div class="benefit-card">
+                <div class="benefit-title">Mealime</div>
+                <p>Generador de planes de comidas personalizados con listas de compras.</p>
+            </div>
+            <div class="benefit-card">
+                <div class="benefit-title">Paprika</div>
+                <p>Organizador de recetas, planificador de comidas, listas de compras inteligentes.</p>
+            </div>
+        </div>
+
+        <h3>Equipamiento Esencial de Cocina</h3>
+        <div class="highlight-box">
+            <p><strong>Inversiones que valen la pena:</strong></p>
+            <ul>
+                <li><strong>Báscula de cocina digital</strong> - Para porciones precisas ($20-30)</li>
+                <li><strong>Set de contenedores de vidrio</strong> - Seguros para microondas ($40-60)</li>
+                <li><strong>Sartén antiadherente de calidad</strong> - Menos aceite necesario ($30-50)</li>
+                <li><strong>Batidora de alta potencia</strong> - Smoothies perfectos ($50-100)</li>
+                <li><strong>Bandeja para hornear grande</strong> - Para sheet-pan cooking ($15-25)</li>
+                <li><strong>Cuchillo de chef afilado</strong> - Prep más rápido y seguro ($30-70)</li>
+            </ul>
+        </div>
+
+        <h3>Técnicas de Almacenamiento</h3>
+        <div class="recipe-card">
+            <h3 style="margin-top: 0;">Maximiza Frescura</h3>
+            <ul style="margin-top: 10px;">
+                <li><strong>Proteínas cocidas:</strong> 3-4 días en refrigerador, 2-3 meses congelados</li>
+                <li><strong>Vegetales cortados:</strong> 3-5 días en contenedores herméticos</li>
+                <li><strong>Granos cocidos:</strong> 5-7 días refrigerados, 6 meses congelados</li>
+                <li><strong>Salsas caseras:</strong> 7-10 días en frascos de vidrio</li>
+                <li><strong>Comidas completas:</strong> 3-4 días máximo para mejor sabor</li>
+            </ul>
+        </div>
+
+        <h3>Tips de Congelación</h3>
+        <ul>
+            <li><strong>Porciones individuales:</strong> Congela en muffin tins para porciones perfectas</li>
+            <li><strong>Smoothie packs:</strong> Pre-porciona ingredientes en bolsas congeladoras</li>
+            <li><strong>Batch soups:</strong> Congela en bolsas ziplock planas (se apilan mejor)</li>
+            <li><strong>Etiqueta todo:</strong> Fecha + contenido con marcador permanente</li>
+            <li><strong>Descongelación segura:</strong> Overnight en refrigerador o bajo agua fría</li>
+        </ul>
+
+        <h3>Checklist Semanal</h3>
+        <div class="highlight-box">
+            <p><strong>Domingo (Día de Prep):</strong></p>
+            <ul>
+                <li>☐ Revisar plan de la semana</li>
+                <li>☐ Hacer compras con lista</li>
+                <li>☐ Batch cooking 2-3 horas</li>
+                <li>☐ Almacenar en contenedores etiquetados</li>
+            </ul>
+            <p style="margin-top: 15px;"><strong>Durante la Semana:</strong></p>
+            <ul>
+                <li>☐ Check matutino: ¿qué comidas llevar hoy?</li>
+                <li>☐ Reheat inteligente (no sobre-cocinar)</li>
+                <li>☐ Nota qué funcionó bien</li>
+                <li>☐ Ajusta plan según necesites</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Página 16: Q&A Frecuentes -->
+    <div class="page">
+        <h2>Preguntas Frecuentes</h2>
+
+        <div class="recipe-card">
+            <h3 style="margin-top: 0;">¿Qué hago si no me gusta cocinar?</h3>
+            <p>Empieza con las recetas más simples (5-10 minutos) como overnight oats y smoothies. 
+            El batch cooking reduce el tiempo en la cocina a solo 2-3 horas por semana. Muchas 
+            usuarias que "odiaban cocinar" ahora disfrutan el proceso porque es eficiente y 
+            ven resultados inmediatos.</p>
+        </div>
+
+        <div class="recipe-card">
+            <h3 style="margin-top: 0;">¿Puedo seguir el plan siendo vegetariana/vegana?</h3>
+            <p>¡Absolutamente! Cada receta incluye swaps de proteína vegetal. Sustituye pollo 
+            por tofu/tempeh, usa proteína en polvo plant-based, y aumenta legumbres. Los 
+            macros se mantienen similares con las alternativas sugeridas.</p>
+        </div>
+
+        <div class="recipe-card">
+            <h3 style="margin-top: 0;">¿Necesito suplementos además de las comidas?</h3>
+            <p>La base del programa es comida real. Suplementos útiles pero opcionales: 
+            proteína en polvo (conveniencia), creatina (performance), omega-3 si no comes 
+            pescado, y vitamina D si vives en clima poco soleado. Consulta con un profesional 
+            para necesidades específicas.</p>
+        </div>
+
+        <div class="recipe-card">
+            <h3 style="margin-top: 0;">¿Qué hago cuando viajo o salgo a comer?</h3>
+            <p>La regla 80/20 es tu amiga. En restaurantes: prioriza proteína + vegetales, 
+            pregunta por preparaciones a la plancha, pide salsas al lado. Para viajes: lleva 
+            proteína en polvo, frutos secos, y buscas supermercados locales para opciones 
+            frescas.</p>
+        </div>
+
+        <div class="recipe-card">
+            <h3 style="margin-top: 0;">¿Puedo ganar músculo con este plan?</h3>
+            <p>Sí, especialmente si combinas con entrenamiento de fuerza consistente. El plan 
+            incluye 30%+ proteína por comida y timing estratégico pre/post-workout. Para 
+            volumen agresivo, usa las guías de personalización para aumentar calorías en 
+            200-300 principalmente de carbs.</p>
+        </div>
+
+        <div class="recipe-card">
+            <h3 style="margin-top: 0;">¿Qué hago si me aburro de las mismas comidas?</h3>
+            <p>El programa rota cada semana con nuevas recetas. Además, usa los "hacks de 
+            chef casera" para transformar bases iguales en sabores diferentes. La clave: 
+            prepara bases neutras y varía especias/salsas diariamente.</p>
+        </div>
+
+        <div class="recipe-card">
+            <h3 style="margin-top: 0;">¿Funciona para pérdida de grasa?</h3>
+            <p>Sí, usa las guías de personalización para ajustar a déficit calórico 
+            (1400-1600 cal). La alta proteína mantiene músculo mientras pierdes grasa. 
+            Espera pérdida sostenible de 0.5-1 lb por semana con energía estable para 
+            entrenar.</p>
+        </div>
+
+        <div class="recipe-card">
+            <h3 style="margin-top: 0;">¿Cuánto tiempo toma ver resultados?</h3>
+            <p>Energía y digestión mejoran en 3-7 días. Cambios visibles en composición 
+            corporal en 2-3 semanas con entrenamiento. Hábitos sostenibles se consolidan 
+            en las 4 semanas completas. La consistencia es más importante que la perfección.</p>
+        </div>
+    </div>
+
+    <!-- Página 17: Beneficios de Completar el Programa -->
+    <div class="page">
+        <h2>Los 6 Beneficios de Completar el Programa</h2>
+
+        <div class="benefits-grid">
+            <div class="benefit-card">
+                <div class="icon">👨‍🍳</div>
+                <div class="benefit-title">Confianza Total</div>
+                <p>Domina tu cocina como una pro. Nunca más dudas frente al refrigerador 
+                sobre qué preparar.</p>
+            </div>
+            <div class="benefit-card">
+                <div class="icon">⚡</div>
+                <div class="benefit-title">Energía Explosiva</div>
+                <p>Despierta con ganas de comerte el mundo. Entrenamientos más intensos 
+                sin crashes.</p>
+            </div>
+            <div class="benefit-card">
+                <div class="icon">⏰</div>
+                <div class="benefit-title">Ahorro de Tiempo</div>
+                <p>10 horas liberadas cada mes. Más tiempo para entrenar, descansar, 
+                o lo que amas.</p>
+            </div>
+        </div>
+
+        <div class="benefits-grid" style="margin-top: 20px;">
+            <div class="benefit-card">
+                <div class="icon">💰</div>
+                <div class="benefit-title">Presupuesto Inteligente</div>
+                <p>$50 más en tu bolsillo mensualmente. Compras estratégicas eliminan 
+                desperdicio.</p>
+            </div>
+            <div class="benefit-card">
+                <div class="icon">🍽️</div>
+                <div class="benefit-title">Digestión Óptima</div>
+                <p>Gut health para gains reales. Menos hinchazón, mejor absorción de 
+                nutrientes.</p>
+            </div>
+            <div class="benefit-card">
+                <div class="icon">💪</div>
+                <div class="benefit-title">Resultados Gym</div>
+                <p>Nutrición que amplifica tu esfuerzo. Músculos más definidos, 
+                recuperación más rápida.</p>
+            </div>
+        </div>
+
+        <div class="chart-container" style="margin-top: 40px;">
+            <h3 style="margin-top: 0; text-align: center;">Transformación Completa</h3>
+            <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 30px; margin-top: 30px;">
+                <div>
+                    <h4 style="color: #0d4d3d; margin-bottom: 15px;">Física</h4>
+                    <ul style="font-size: 15px;">
+                        <li>Composición corporal mejorada</li>
+                        <li>Más masa muscular magra</li>
+                        <li>Mejor definición</li>
+                        <li>Piel más clara</li>
+                        <li>Cabello/uñas más fuertes</li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 style="color: #0d4d3d; margin-bottom: 15px;">Mental</h4>
+                    <ul style="font-size: 15px;">
+                        <li>Confianza en la cocina</li>
+                        <li>Relación sana con comida</li>
+                        <li>Sin culpa en antojos</li>
+                        <li>Claridad mental</li>
+                        <li>Menos estrés diario</li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 style="color: #0d4d3d; margin-bottom: 15px;">Performance</h4>
+                    <ul style="font-size: 15px;">
+                        <li>Entrenamientos más intensos</li>
+                        <li>Recuperación acelerada</li>
+                        <li>Energía sostenida 24/7</li>
+                        <li>Mejor sueño profundo</li>
+                        <li>Menos fatiga muscular</li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 style="color: #0d4d3d; margin-bottom: 15px;">Lifestyle</h4>
+                    <ul style="font-size: 15px;">
+                        <li>Hábitos sostenibles</li>
+                        <li>Sistema que funciona</li>
+                        <li>Menos tiempo cocinando</li>
+                        <li>Más dinero ahorrado</li>
+                        <li>Balance vida-gym</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="cta-box" style="margin-top: 40px;">
+            <h3>Transforma Tu Cocina en 4 Semanas</h3>
+            <p style="font-size: 18px; margin: 20px 0;">
+                Domina el meal prep, optimiza tu nutrición y alimenta tus entrenamientos 
+                con un sistema probado por más de 100 usuarias.
+            </p>
+            <p style="font-size: 16px; font-weight: 600; margin-top: 30px;">
+                💥 BUNDLE ESPECIAL DISPONIBLE
+            </p>
+            <p style="font-size: 14px; opacity: 0.9;">
+                Combina este programa con el Curso de Entrenamiento completo para 
+                resultados máximos
+            </p>
+        </div>
+    </div>
+
+    <!-- Página Final: Call to Action -->
+    <div class="page cover">
+        <h1 style="font-size: 42px;">Es Tu Momento de Brillar</h1>
+        
+        <div class="highlight-box" style="max-width: 700px;">
+            <h3 style="color: #0d4d3d; margin-bottom: 20px;">
+                Ya tienes todo lo que necesitas
+            </h3>
+            <p style="font-size: 16px; line-height: 1.8;">
+                ✓ 40+ recetas probadas con macros balanceados<br>
+                ✓ Listas de compras optimizadas para 2 presupuestos<br>
+                ✓ Sistema de batch cooking que ahorra 10h/mes<br>
+                ✓ Guías de pairing con entrenamientos<br>
+                ✓ Swaps para todas las dietas (vegano, sin gluten, etc.)<br>
+                ✓ Tracker compatible con tus apps favoritas
+            </p>
+        </div>
+
+        <div style="margin: 40px 0; padding: 30px; background: white; border-radius: 12px; max-width: 600px;">
+            <h3 style="color: #0d4d3d; text-align: center; margin-bottom: 15px;">
+                El Compromiso Contigo Misma
+            </h3>
+            <p style="font-size: 15px; text-align: center; color: #1a5f4a;">
+                4 semanas. Un mes de tu vida para cambiar tu relación con la comida para siempre.
+            </p>
+            <div style="margin-top: 25px; padding-top: 25px; border-top: 2px solid #dce8e4;">
+                <p style="font-size: 14px; text-align: center; color: #4a7a6b;">
+                    "La mejor inversión que puedes hacer es en tu propia salud y bienestar. 
+                    Este programa te da las herramientas. Tú pones la consistencia."
+                </p>
+            </div>
+        </div>
+
+        <div style="background: linear-gradient(135deg, #0d4d3d 0%, #1a5f4a 100%); 
+                    padding: 40px; border-radius: 12px; max-width: 700px; color: white;">
+            <h3 style="color: white; font-size: 32px; margin-bottom: 20px;">
+                ¡Enciende tu energía, chica gym! ⚡
+            </h3>
+            <p style="font-size: 18px; margin-bottom: 30px; line-height: 1.6;">
+                Imagina abrir tu cocina mañana sabiendo exactamente qué preparar, 
+                sintiéndote confiada, poderosa, y lista para conquistar tu día. 
+                Este programa te da todas las herramientas para lograrlo.
+            </p>
+            <div style="text-align: center; padding: 20px; background: rgba(255,255,255,0.1); 
+                        border-radius: 8px;">
+                <p style="font-size: 18px; margin-bottom: 15px; font-weight: 600;">
+                    Tu transformación comienza ahora
+                </p>
+                <p style="font-size: 14px; opacity: 0.85; margin-top: 15px;">
+                    Acceso inmediato • Recetas probadas • Sistema completo de 4 semanas
+                </p>
+            </div>
+        </div>
+
+        <p style="font-size: 16px; margin-top: 40px; color: #1a5f4a; max-width: 600px; text-align: center;">
+            <strong>Nota:</strong> Este es un producto digital. Recibirás acceso inmediato 
+            después de la compra para descargar todos los materiales en PDF.
+        </p>
+
+        <div style="margin-top: 40px; padding: 25px; background: #f5f9f7; border-radius: 12px; 
+                    border-left: 4px solid #57a68f; max-width: 600px;">
+            <p style="font-size: 14px; color: #1a5f4a; text-align: center; line-height: 1.6;">
+                <strong>¿Preguntas?</strong><br>
+                Contáctanos en andreaavtrs@gmail.com<br>
+                Respondemos en menos de 24 horas
+            </p>
+        </div>
+
+        <p style="margin-top: 50px; font-size: 18px; color: #0d4d3d; font-weight: 600;">
+            Gracias por nutrirte en grande 💚
+        </p>
+        
+        <p style="font-size: 14px; color: #4a7a6b; margin-top: 10px;">
+            © 2025 Fuel Fire Program • Todos los derechos reservados
+        </p>
+    </div>
+
+</body>
+</html>
